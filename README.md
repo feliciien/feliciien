@@ -1,8 +1,8 @@
-# Felicien Diouf — BoltIQ Capital
+# Felicien Diouf — BoltIQ 
 
 > Systematic. Scalable. Inevitable.
 
-Founder & CEO of **BoltIQ Capital** — systematic quant trading operation
+Founder & CEO of **BoltIQ** — systematic quant trading operation
 building toward a regulated hedge fund.
 
 **Active funded accounts:** FTMO · Funding Pips · ACG · Finotive · FivePercentOnline
