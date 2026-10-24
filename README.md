@@ -1,22 +1,11 @@
-# Felicien Diouf — BoltIQ 
+Founder & CEO of WorkFusionApp, Inc., a Delaware-incorporated U.S. technology company specializing in quantitative trading, algorithmic execution, artificial intelligence, and financial automation.
 
-> Systematic. Scalable. Inevitable.
+We develop advanced MetaTrader 5 Expert Advisors, systematic trading strategies, and risk management solutions under the BoltIQ brand.
 
-Founder & CEO of **BoltIQ** — systematic quant trading operation
-building toward a regulated hedge fund.
+Our mission is to deliver robust, research-driven trading technology focused on disciplined execution, risk control, and measurable performance.
 
-**Active funded accounts:** FTMO · Funding Pips · ACG · Finotive · FivePercentOnline
-**Instrument:** XAUUSD | **Stack:** MQL5 · MT5 · Node.js · Python
-**Recognition:** Top 10 Global Builder — LabLab.ai (Legend)
+Company: WorkFusionApp, Inc.
+Incorporation: Delaware, United States
+Specialization: Quantitative Trading | MQL5 | AI | Financial Technology
 
----
-
-### What I build
-- 🔬 BoltIQ Gold Portfolio Engine — 20 strategies, ONNX ML filter
-- 📊 BoltIQ Command — real-time multi-account dashboard  
-- ⚡ BoltIQ Gold EA — published on MQL5 Market
-- 🔁 Systematic trade lifecycle: thesis → backtest → walk-forward → live → audit
-
----
-
-🔗 [boltiqcapital.com](https://boltiqtrade.vercel.app/) · [MQL5](https://www.mql5.com/en/users/feliciien) · [LinkedIn](https://www.linkedin.com/in/felicien-diouf-68b998216/)
+🔗  https://boltiqmarkets.com/· [MQL5](https://www.mql5.com/en/users/feliciien) · [LinkedIn](https://www.linkedin.com/in/felicien-diouf-68b998216/)
